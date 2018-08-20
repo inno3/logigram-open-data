@@ -1,0 +1,13 @@
+{
+	"id": "dtn21",
+	"question": "J'anonymise ces données",
+	
+"answers": [
+
+		{
+			"text": "Suivant",
+			"target": "dtn22"
+		},
+		
+	]
+}

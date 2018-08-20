@@ -1,0 +1,17 @@
+{
+	"id": "dtn23",
+	"question": "J'ai des droits de propriété intellectuelle sur ces données",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn25"
+		},
+		{
+			"text": "Non",
+			"target": "dtn24"
+		},
+		
+	]
+}

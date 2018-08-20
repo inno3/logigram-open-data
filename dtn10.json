@@ -1,0 +1,17 @@
+{
+	"id": "dtn10",
+	"question": "L'administration en est-elle titulaire ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn11"
+		},
+		{
+			"text": "Non",
+			"target": "dtn12"
+		},
+		
+	]
+}

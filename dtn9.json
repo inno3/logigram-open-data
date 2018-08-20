@@ -1,0 +1,17 @@
+{
+	"id": "dtn9",
+	"question": "Je souhaite spontannément ouvrir mes données",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn8"
+		},
+		{
+			"text": "Non",
+			"target": "anode2"
+		},
+		
+	]
+}

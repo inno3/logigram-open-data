@@ -1,0 +1,13 @@
+{
+	"id": "dtn17",
+	"question": "Occulter les mentions",
+	
+"answers": [
+
+		{
+			"text": "Suivant",
+			"target": "dtn18"
+		},
+		
+	]
+}

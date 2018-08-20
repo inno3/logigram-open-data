@@ -1,0 +1,17 @@
+{
+	"id": "dtn19",
+	"question": "Ces données font-elles partie des jeux listés par décret ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn19"
+		},
+		{
+			"text": "Non",
+			"target": "dtn22"
+		},
+		
+	]
+}

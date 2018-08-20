@@ -1,0 +1,17 @@
+{
+	"id": "dtn15",
+	"question": "Ces documents présentent-ils des mentions relatives à la vie privée ou au secret commercial et industriel ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn16"
+		},
+		{
+			"text": "Non",
+			"target": "dtn18"
+		},
+		
+	]
+}

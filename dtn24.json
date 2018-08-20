@@ -1,0 +1,17 @@
+{
+	"id": "dtn24",
+	"question": "Je veux utiliser une licence",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn25"
+		},
+		{
+			"text": "Non",
+			"target": "anode1"
+		},
+		
+	]
+}

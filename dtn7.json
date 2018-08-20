@@ -1,0 +1,17 @@
+{
+	"id": "dtn7",
+	"question": "Suis-je une collectivité territoriale de plus de 3500 habitants ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn8"
+		},
+		{
+			"text": "Non",
+			"target": "dtn6"
+		},
+		
+	]
+}

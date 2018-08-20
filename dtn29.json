@@ -1,0 +1,17 @@
+{
+	"id": "dtn29",
+	"question": "Quel type de licence je veux appliquer ?",
+	
+"answers": [
+
+		{
+			"text": "Licence permissive",
+			"target": "anode7"
+		},
+			{
+			"text": "Autre",
+			"target": "anode6"
+		},
+		
+	]
+}

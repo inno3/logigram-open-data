@@ -1,19 +1,16 @@
 {
 	"id": "dtn2",
-	"question": "Is your computer running the Windows 10 Preview?",
+	"question": "Ces données sont-elles déjà sous format numérique ?",
 	"answers": [
 
 		{
-			"text": "Yes",
-			"target": "dtn3"
+			"text": "Oui",
+			"target": "dtn4"
 		},
 		{
-			"text": "No, I'm running Vista",
-			"target": "anode2"
+			"text": "Non",
+			"target": "dtn6"
 		},
-		{
-			"text": "No, I'm running XP",
-			"target": "anode2"
-		}
+		
 	]
 }

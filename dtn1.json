@@ -1,15 +1,19 @@
 {
 	"id": "dtn1",
-	"question": "Is your copy of Windows genuine?",
+	"question": "J'exerce une mission de service public et je produis ou reçois des données (contenus, bases de données ou logiciels)",
 	"answers": [
 
 		{
-			"text": "Yes",
-			"target": "anode1"
+			"text": "Contenus (textes, images, vidéos, etc.)",
+			"target": "dtn2"
 		},
 		{
-			"text": "No",
-			"target": "anode2"
+			"text": "Bases de données",
+			"target": "dtn3"
+		}
+		{
+			"text": "Logiciels",
+			"target": "dtn3"
 		}
 	]
 }

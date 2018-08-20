@@ -1,0 +1,17 @@
+{
+	"id": "dtn20",
+	"question": "Ai-je l'autorisation de l'intéressé pour \ncommuniquer ces données ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn22"
+		},
+		{
+			"text": "Non",
+			"target": "dtn21"
+		},
+		
+	]
+}

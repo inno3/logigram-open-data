@@ -1,0 +1,21 @@
+{
+	"id": "dtn28",
+	"question": "Quel type de licence je veux appliquer ?",
+	
+"answers": [
+
+		{
+			"text": "Licence permissive",
+			"target": "anode4"
+		},
+		{
+			"text": "Licence avec réciprocité",
+			"target": "anode5"
+		},
+		{
+			"text": "Autre",
+			"target": "anode6"
+		},
+		
+	]
+}

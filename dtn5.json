@@ -1,0 +1,17 @@
+{
+	"id": "dtn5",
+	"question": "Ces données sont-elles dans le répertoire ?",
+	
+"answers": [
+
+		{
+			"text": "Oui",
+			"target": "dtn3"
+		},
+		{
+			"text": "Non",
+			"target": "dtn6"
+		},
+		
+	]
+}
