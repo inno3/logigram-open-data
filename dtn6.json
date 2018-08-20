@@ -1,17 +1,14 @@
 {
-	"id": "dtn6",
-	"question": "Ai-je reçu une demande de communication ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn8"
-		},
-		{
-			"text": "Non",
-			"target": "dtn9"
-		},
-		
-	]
+  "id": "dtn6",
+  "question": "Ai-je reçu une demande de communication ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn8"
+    },
+    {
+      "text": "Non",
+      "target": "dtn9"
+    }
+  ]
 }

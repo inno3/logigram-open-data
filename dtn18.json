@@ -1,17 +1,14 @@
 {
-	"id": "dtn18",
-	"question": "Ces documents font-ils mention de données à caractère personnel ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn19"
-		},
-		{
-			"text": "Non",
-			"target": "dtn22"
-		},
-		
-	]
+  "id": "dtn18",
+  "question": "Ces documents font-ils mention de données à caractère personnel ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn19"
+    },
+    {
+      "text": "Non",
+      "target": "dtn22"
+    }
+  ]
 }

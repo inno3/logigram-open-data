@@ -1,17 +1,14 @@
 {
-	"id": "dtn3",
-	"question": "Suis-je une administration de plus de 50 fonctionnaires ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn7"
-		},
-		{
-			"text": "Non",
-			"target": "dtn6"
-		},
-		
-	]
+  "id": "dtn3",
+  "question": "Suis-je une administration de plus de 50 fonctionnaires ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn7"
+    },
+    {
+      "text": "Non",
+      "target": "dtn6"
+    }
+  ]
 }

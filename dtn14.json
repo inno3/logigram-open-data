@@ -1,13 +1,10 @@
 {
-	"id": "dtn14",
-	"question": "Occulter ces mentions",
-	
-"answers": [
-
-		{
-			"text": "Suivant",
-			"target": "dtn15"
-		},
-			
-	]
+  "id": "dtn14",
+  "question": "Occulter ces mentions",
+  "answers": [
+    {
+      "text": "Suivant",
+      "target": "dtn15"
+    }
+  ]
 }

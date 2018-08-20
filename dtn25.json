@@ -1,17 +1,14 @@
 {
-	"id": "dtn25",
-	"question": "Le principe d'une licence gratuite me convient",
-	
-"answers": [
-
-		{
-			"text": "Non",
-			"target": "dtn26"
-		},
-		{
-			"text": "Oui",
-			"target": "dtn27"
-		},
-		
-	]
+  "id": "dtn25",
+  "question": "Le principe d'une licence gratuite me convient",
+  "answers": [
+    {
+      "text": "Non",
+      "target": "dtn26"
+    },
+    {
+      "text": "Oui",
+      "target": "dtn27"
+    }
+  ]
 }

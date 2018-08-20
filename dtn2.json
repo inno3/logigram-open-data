@@ -1,16 +1,14 @@
 {
-	"id": "dtn2",
-	"question": "Ces données sont-elles déjà sous format numérique ?",
-	"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn4"
-		},
-		{
-			"text": "Non",
-			"target": "dtn6"
-		},
-		
-	]
+  "id": "dtn2",
+  "question": "Ces données sont-elles déjà sous format numérique ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn4"
+    },
+    {
+      "text": "Non",
+      "target": "dtn6"
+    }
+  ]
 }

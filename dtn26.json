@@ -1,17 +1,14 @@
 {
-	"id": "dtn26",
-	"question": "Les coûts liés à l'accomplissement de \nma MSP sont-ils couverts à moins de 75% par \ndes recettes fiscales, dotations ou subventions ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "Anode3"
-		},
-		{
-			"text": "Non",
-			"target": "dtn27"
-		},
-		
-	]
+  "id": "dtn26",
+  "question": "Les coûts liés à l'accomplissement de \nma MSP sont-ils couverts à moins de 75% par \ndes recettes fiscales, dotations ou subventions ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "Anode3"
+    },
+    {
+      "text": "Non",
+      "target": "dtn27"
+    }
+  ]
 }

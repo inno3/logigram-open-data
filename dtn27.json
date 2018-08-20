@@ -1,21 +1,18 @@
 {
-	"id": "dtn27",
-	"question": "De quel type de création s'agit-il ?",
-	
-"answers": [
-
-		{
-			"text": "Des logiciels",
-			"target": "dtn28"
-		},
-		{
-			"text": "Des contenus",
-			"target": "dtn29"
-		},
-		{
-			"text": "Des bases de données",
-			"target": "dtn30"
-		},
-		
-	]
+  "id": "dtn27",
+  "question": "De quel type de création s'agit-il ?",
+  "answers": [
+    {
+      "text": "Des logiciels",
+      "target": "dtn28"
+    },
+    {
+      "text": "Des contenus",
+      "target": "dtn29"
+    },
+    {
+      "text": "Des bases de données",
+      "target": "dtn30"
+    }
+  ]
 }

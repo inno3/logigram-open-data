@@ -1,13 +1,10 @@
 {
-	"id": "dtn22",
-	"question": "Je publie ces données en Open Data sur Internet et les communique au demandeur, le cas échéant",
-	
-"answers": [
-
-		{
-			"text": "Suivant",
-			"target": "dtn23"
-		},
-		
-	]
+  "id": "dtn22",
+  "question": "Je publie ces données en Open Data sur Internet et les communique au demandeur, le cas échéant",
+  "answers": [
+    {
+      "text": "Suivant",
+      "target": "dtn23"
+    }
+  ]
 }

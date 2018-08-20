@@ -1,17 +1,14 @@
 {
-	"id": "dtn8",
-	"question": "Ces documents sont-ils protégés par des droits de propriété intellectuelle ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn10"
-		},
-		{
-			"text": "Non",
-			"target": "dtn11"
-		},
-		
-	]
+  "id": "dtn8",
+  "question": "Ces documents sont-ils protégés par des droits de propriété intellectuelle ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn10"
+    },
+    {
+      "text": "Non",
+      "target": "dtn11"
+    }
+  ]
 }

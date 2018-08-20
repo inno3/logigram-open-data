@@ -1,17 +1,14 @@
 {
-	"id": "dtn16",
-	"question": "Ai-je l'accord de l'intéressé pour communiquer ces données ?",
-	
-"answers": [
-
-		{
-			"text": "Oui",
-			"target": "dtn18"
-		},
-		{
-			"text": "Non",
-			"target": "dtn17"
-		},
-		
-	]
+  "id": "dtn16",
+  "question": "Ai-je l'accord de l'intéressé pour communiquer ces données ?",
+  "answers": [
+    {
+      "text": "Oui",
+      "target": "dtn18"
+    },
+    {
+      "text": "Non",
+      "target": "dtn17"
+    }
+  ]
 }
