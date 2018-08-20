@@ -1,17 +1,14 @@
 {
   "id": "start",
-  "question": "J'exerce une mission de service public et je produis ou reçois des données (contenus, bases de données ou logiciels)",
+  "question": "J'exerce une mission de service public et je produis ou reçois des données. 
+  S'agit-il :  (",
   "answers": [
     {
-      "text": "Contenus (textes, images, vidéos, etc.)",
+      "text": " De contenus (textes, images, vidéos, etc.)",
       "target": "dtn2"
     },
     {
-      "text": "Bases de données",
-      "target": "dtn3"
-    },
-    {
-      "text": "Logiciels",
+      "text": "D'autres éléments (Bases de données ou logiciels)",
       "target": "dtn3"
     }
   ]
