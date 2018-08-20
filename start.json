@@ -1,7 +1,6 @@
 {
   "id": "start",
-  "question": "J'exerce une mission de service public et je produis ou reçois des données. 
-  S'agit-il :  (",
+  "question": "J'exerce une mission de service public et je produis ou reçois des données. S'agit-il : ",
   "answers": [
     {
       "text": " De contenus (textes, images, vidéos, etc.)",
