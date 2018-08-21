@@ -62,6 +62,8 @@
             }
 
             // show / hide the 'loading' overlay for ajax calls
+            // Actually, looks like we don't need it
+            /*
             $(document)
                 .ajaxStart(function () {
                     $("#decision-tree-loading").show(plugin.settings.animation_speed);
@@ -70,7 +72,7 @@
                 .ajaxStop(function () {
                     $("#decision-tree-loading").hide(plugin.settings.animation_speed);
                 });
-
+*/
         }
 
         plugin.init();
