@@ -1,0 +1,12 @@
+.dtNode div ul li {
+    list-style-type:none;}
+
+.dtNode div ul li:before {
+
+	content:"\00bb";
+	font-size:120%;
+	margin-right:4px;}
+
+.dtNode div ul li.ticked:before {
+    content:"\2713";
+}
