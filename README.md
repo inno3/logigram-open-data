@@ -2,7 +2,7 @@
 
 Logigramme Open Data
 
-Le site est servi grâce aux [Gitlab Pages](https://inno3.frama.io/logigramme-opendata/).
+Vous pouvez avoir [un aperçu du site](https://inno3.frama.io/logigramme-opendata/)grâce aux Gitlab Pages.
 
 # Crédits
 
