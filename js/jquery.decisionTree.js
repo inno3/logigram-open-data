@@ -40,7 +40,8 @@
             plugin.settings = $.extend({}, defaults, options);
 
             // first thing we need to do is create our 'loading' div, if it doesn't already exist
-            if (!document.getElementById("decision-tree-loading")) {
+            // actuall, we don't, we won't
+            /* if (!document.getElementById("decision-tree-loading")) {
 
                 var loadingDiv = document.createElement("div"),
                     loadingPara = document.createElement("p"),
@@ -60,6 +61,7 @@
                 document.body.appendChild(loadingDiv);
 
             }
+            */
 
             // show / hide the 'loading' overlay for ajax calls
             // Actually, looks like we don't need it
@@ -171,12 +173,12 @@
                         for (var i = 0, ii = data.answers.length; i < ii; i++) {
 
                             // create a list item for the answer
-                            startQuestions += "<li><a href='#" + data.answers[i].target + "' aria-selected='false'>" + data.answers[i].text + "</li>";
+                            startQuestions += "<li><a class='btn btn-secondary' href='#" + data.answers[i].target + "' aria-selected='false'>" + data.answers[i].text + "</li>";
 
                         }
 
                         // add the question div to the holder div
-                        $(questionHolder).prepend("<div id='" + theChain[0] + "' class='startNode dtNode active'><h3>" + data.question + "</h3>" + question_text + "<ul>" + startQuestions + "</ul></div>");
+                        $(questionHolder).prepend("<div id='" + theChain[0] + "' class='startNode dtNode active card text-white bg-info mb-3'><div class='card-body'><h4> " + data.question + "</h4>" + question_text + "<ul class='btn-group-vertical' data-toggle='buttons'>" + startQuestions + "</ul></div></div>");
 
                     },
                     error: function() {
