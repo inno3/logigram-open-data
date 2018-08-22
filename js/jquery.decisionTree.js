@@ -62,6 +62,8 @@
             }
 
             // show / hide the 'loading' overlay for ajax calls
+            // Actually, looks like we don't need it
+            /*
             $(document)
                 .ajaxStart(function () {
                     $("#decision-tree-loading").show(plugin.settings.animation_speed);
@@ -70,7 +72,7 @@
                 .ajaxStop(function () {
                     $("#decision-tree-loading").hide(plugin.settings.animation_speed);
                 });
-
+*/
         }
 
         plugin.init();
@@ -251,7 +253,7 @@
                                 }
 
                                 // add the question node to the start of the holder div
-                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode active'><h3>" + data.question + "</h3>" + question_text + "<ul>" + dtQuestions + "</ul></div>");
+                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode active card text-white bg-secondary mb-3'><div class='card-body'><h4>" + data.question + "</h4>" + question_text + "<ul>" + dtQuestions + "</ul></div></div>");
                                 //$(questionHolder).prepend("<div class='" + theChain[theChain.length - 1] + " dtNode active'><h3>" + data.question + "</h3>" + question_text + "<ul>" + dtQuestions + "</ul></div>");
 
 
@@ -273,14 +275,14 @@
 
                                 // if we have link that we want to use
                                 if (data.link !== undefined && plugin.settings.answer_link) {
-                                    answer_title = "<h3><a href='" + data.link + "' target='" + plugin.settings.answer_target + "'>" + data.title + "</a></h3>";
+                                    answer_title = "<h4><a href='" + data.link + "' target='" + plugin.settings.answer_target + "'>" + data.title + "</a></h4>";
                                 // or we just have the title
                                 } else {
-                                    answer_title = "<h3>" + data.title + "</h3>";
+                                    answer_title = "<h4>" + data.title + "</h4>";
                                 }
 
                                 // add the answer node to the start of the holder div
-                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode answerNode'>" + answer_title + answer_image + data.description + "</div>");
+                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode answerNode card text-white bg-success mb-3'><div class='card-body'>" + answer_title + answer_image + data.description + "</div></div>");
                                 //$(questionHolder).prepend("<div class='" + theChain[theChain.length - 1] + " dtNode answerNode'>" + answer_title + answer_image + data.description + "</div>");
 
                             }
