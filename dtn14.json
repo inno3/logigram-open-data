@@ -1,6 +1,6 @@
 {
   "id": "dtn14",
-  "question": "Occulter ces mentions",
+  "question": "<div class='alert alert-dismissible alert-warning'>Occulter ces mentions </div>",
   "answers": [
     {
       "text": "Suivant",
