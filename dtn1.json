@@ -1,13 +1,13 @@
 {
   "id": "dtn1",
-  "question": "J'exerce une mission de service public et je produis ou reçois des données (contenus, bases de données ou logiciels)",
+  "question": "J'exerce une <a 'href=faq.html#mission-service-public' target='_blank'>mission de service public</a> et je produis ou reçois des données (contenus, bases de données ou logiciels)",
   "answers": [
     {
       "text": "Contenus (textes, images, vidéos, etc.)",
       "target": "dtn2"
     },
     {
-      "text": "Bases de données",
+      "text": "<a 'href=faq.html#base-de-donnees' target='_blank'>Bases de données</a>",
       "target": "dtn3"
     },
     {
