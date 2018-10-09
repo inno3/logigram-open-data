@@ -1,6 +1,7 @@
 {
   "id": "dtn19",
-  "question": "Ces données font-elles partie des jeux listés par décret ?",
+  "question": "Ces données font-elles partie des jeux listés par <a href='https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000034194946&categorieLien=id', target='_blank'>décret</a> ?",
+
   "answers": [
     {
       "text": "Oui",
@@ -12,3 +13,4 @@
     }
   ]
 }
+
