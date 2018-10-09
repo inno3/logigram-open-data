@@ -1,6 +1,6 @@
 {
   "id": "dtn21",
-  "question": "<div class='alert alert-dismissible alert-warning'>J'anonymise ces données </div>",
+  "question": "<div class='alert alert-dismissible alert-warning'>J'<a href=<a href='faq.html#anonymisation', target='_blank'>anonymise </a>ces données </div>",
   "answers": [
     {
       "text": "Suivant",

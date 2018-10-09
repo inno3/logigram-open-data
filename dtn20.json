@@ -1,6 +1,6 @@
 {
   "id": "dtn20",
-  "question": "Ai-je l'autorisation de l'intéressé pour \ncommuniquer ces données ?",
+  "question": "Ai-je l'autorisation de l'intéressé pour communiquer ces données ?",
   "answers": [
     {
       "text": "Oui",

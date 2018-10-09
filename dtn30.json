@@ -3,11 +3,11 @@
   "question": "Quel type de licence je veux appliquer ?",
   "answers": [
     {
-      "text": "Licence permissive",
+      "text": "<a href='faq.html#licence-permissive-a-reciprocite', target='_blank'>Licence permissive</a>",
       "target": "anode7"
     },
     {
-      "text": "Licence avec réciprocité",
+      "text": "<a href='faq.html#licence-permissive-a-reciprocite', target='_blank'>Licence à réciprocité</a>",
       "target": "anode8"
     },
     {

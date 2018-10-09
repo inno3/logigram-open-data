@@ -1,6 +1,6 @@
 {
   "id": "dtn8",
-  "question": "Ces documents sont-ils protégés par des droits de propriété intellectuelle ?",
+  "question": "Ces documents sont-ils protégés par des <a href='faq.html#droits-pi' target='_blank'>droits de propriété intellectuelle</a> ?",
   "answers": [
     {
       "text": "Oui",
