@@ -1,6 +1,6 @@
 {
   "id": "dtn5",
-  "question": "Ces données sont-elles dans le répertoire ?",
+  "question": "Ces données sont-elles dans le <a href=\"faq.html#repertoire\" target=\"_blank\">répertoire</a> ?",
   "answers": [
     {
       "text": "Oui",
