@@ -173,12 +173,12 @@
                         for (var i = 0, ii = data.answers.length; i < ii; i++) {
 
                             // create a list item for the answer
-                            startQuestions += "<li><a class='btn btn-secondary' href='#" + data.answers[i].target + "' aria-selected='false'>" + data.answers[i].text + "</li>";
+                            startQuestions += "<li><a href='#" + data.answers[i].target + "' aria-selected='false'>" + data.answers[i].text + "</li>";
 
                         }
 
                         // add the question div to the holder div
-                        $(questionHolder).prepend("<div id='" + theChain[0] + "' class='startNode dtNode active card text-white bg-info mb-3'><div class='card-body'><h4> " + data.question + "</h4>" + question_text + "<ul class='btn-group-vertical' data-toggle='buttons'>" + startQuestions + "</ul></div></div>");
+                        $(questionHolder).prepend("<div id='" + theChain[0] + "' class='startNode dtNode active card text-white bg-primary mb-3'><div class='card-body'><h4 class='card-title'> " + data.question + "</h4>" + question_text + "<ul class='btn-group-vertical card-text' data-toggle='buttons'>" + startQuestions + "</ul></div></div>");
 
                     },
                     error: function() {
@@ -255,7 +255,7 @@
                                 }
 
                                 // add the question node to the start of the holder div
-                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode active card text-white bg-secondary mb-3'><div class='card-body'><h4>" + data.question + "</h4>" + question_text + "<ul>" + dtQuestions + "</ul></div></div>");
+                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode active card text-white bg-primary mb-3'><div class='card-body'><h4>" + data.question + "</h4>" + question_text + "<ul>" + dtQuestions + "</ul></div></div>");
                                 //$(questionHolder).prepend("<div class='" + theChain[theChain.length - 1] + " dtNode active'><h3>" + data.question + "</h3>" + question_text + "<ul>" + dtQuestions + "</ul></div>");
 
 
@@ -284,7 +284,7 @@
                                 }
 
                                 // add the answer node to the start of the holder div
-                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode answerNode card text-white bg-success mb-3'><div class='card-body'>" + answer_title + answer_image + data.description + "</div></div>");
+                                $(questionHolder).prepend("<div id='" + theChain[theChain.length - 1] + "' class='dtNode answerNode card bg-light mb-3'><div class='card-body'>" + answer_title + answer_image + data.description + "</div></div>");
                                 //$(questionHolder).prepend("<div class='" + theChain[theChain.length - 1] + " dtNode answerNode'>" + answer_title + answer_image + data.description + "</div>");
 
                             }
