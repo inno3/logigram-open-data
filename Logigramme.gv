@@ -1,0 +1,171 @@
+digraph prof {
+
+    
+subgraph cluster_0 {
+label = "Situation initiale"
+// Article 1er LPRN & Article L.300-2 du Code des relations entre le public et l'administration (CRPA)
+
+"(1) J'exerce une mission de service public et je produis ou reçois \ndes données (contenus, bases de données ou logiciels)" -> {"A1" "A2" "A3"}
+"A1" [label="(2) Contenus (textes, \nimages, vidéos, etc.)"] ;
+"A2" [label="(3) Bases de données"] ;
+"A3" [label="(4) Logiciels"]
+"Num" [label="(5) Ces données sont-elles déjà sous format numérique ?"] ;
+"A1" -> "Num" ;
+}
+
+subgraph cluster2 {
+label = "Open Data par défaut";
+rank = 2;
+"Admin" [label= "(6) Suis-je une administration de \nplus de 50 fonctionnaires ?"]
+"IESS" [label= "(7) Ces données présentent-elles un intérêt économique, \nsocial, sanitaire ou environnemental ?"]
+// Article 6 II de la LPRN, transposé à l'article L.312-1-1, alinéa 1er, 6° du CRPA
+"Rep" [label= "(8) Sont-elles dans le répertoire ?"]
+// Article 6 II de la LPRN, transposé à l'article L.312-1-1, alinéa 1er,2° du CRPA
+"CT" [label= "(9) Suis-je une collectivité territoriale \nde moins de 3500 habitants ?"]
+// Article 6 II de la LPRN, transposé à l'article L.312-1-1, alinéa 2 du CRPA
+
+"A2" -> "Admin"
+// Article L.312-1-1 du CRPA et Article 1er Décret n° 2016-1922 du 28 décembre 2016, transposé à l'article D. 312-1-1 du CRPA
+"A3" -> "Admin"
+// Article L.312-1-3 du CRPA et Article 1er Décret n° 2016-1922 du 28 décembre 2016, transposé à l'article D. 312-1-4 du CRPA
+"Num" -> "IESS" [label = oui]
+"IESS" -> "Rep"
+"Rep" -> "Admin" [label = oui]
+"IESS" -> "Admin" [label=oui]
+"Admin" -> "CT" [label=oui]
+}
+
+subgraph cluster1 {
+label = "Open Data à la demande"
+rank = 2;
+"Com" [label= "(10) Ai-je reçu une demande de communication ?"]
+// Article 1er III de la LPRN et L.311-1 du CRPA
+
+"Rep" -> "Com" [label=non]
+"Num"->"Com" [label = non]
+"Admin"->"Com" [label=non]
+"CT"->"Com" [label=oui]
+"Com"->"(11) Je souhaite spontanément ouvrir mes données" [label=non]
+}
+"(11) Je souhaite spontanément ouvrir mes données" -> "(NOD) \nPas d'Open Data" [label=non]
+"(NOD) \nPas d'Open Data" [shape=Msquare,color="red",fontcolor=red,fontname=Helvetica];
+
+subgraph cluster_14 {
+subgraph cluster_5 {
+label = "Vérification des Droits de Propriété intellectuelle";
+rankdir=LR;
+"DPI" [label= "(12) Ces documents sont-ils protégés \npar des droit de propriété intellectuelle ?"]
+// Article 11 LPRN, transposé à l'article L.321-3 alinéa 1er du CRPA
+
+"CT" -> "DPI" [label=non]
+"Com" -> "DPI" [label=oui]
+"(11) Je souhaite spontanément ouvrir mes données" -> "DPI" [label=oui]  [style=dotted]
+"DPI" -> "(13) L'administration en est-elle titulaire ?" [label=oui]
+"(13) L'administration en est-elle titulaire ?" -> "(14) Les documents font-ils l'objet d'une autorisation générale \nde réutilisation (Licence Libre) ?" [label = non]
+"(14) Les documents font-ils l'objet d'une autorisation générale \nde réutilisation (Licence Libre) ?" -> "(15) Un accord spécifique a-t-il été négocié ?" [label=non]
+}
+"(15) Un accord spécifique a-t-il été négocié ?" -> "(NOD) \nPas d'Open Data" [label=non]
+
+subgraph cluster_1 {
+label = "Exception 1 : Sécurité et surêté de l'État"
+"SSE" [label= "(16) Ces documents présentent-ils des mentions \nrelatives à la sécurité ou la sûreté de l'Etat ?"]
+// L.311-5 du CRPA
+
+"(13) L'administration en est-elle titulaire ?" -> "SSE" [label = oui]
+"DPI" -> "SSE" [label=non]
+"(15) Un accord spécifique a-t-il été négocié ?" -> "SSE" [label=oui]
+"(14) Les documents font-ils l'objet d'une autorisation générale \nde réutilisation (Licence Libre) ?" -> "SSE" [label=oui]
+"SSE"-> "(18) Occulter ces mentions" [label=oui]
+// L.311-7
+}
+
+subgraph cluster_7 {
+label = "Exception 2 : Vie privée et secret industriel et commercial"
+"VPSC" [label= "(19) Ces documents présentent-ils des \nmentions relatives à la vie privée ou au \nsecret commercial et industriel ?"]
+// L.311-6 du CRPA
+"(18) Occulter ces mentions" -> "VPSC"
+// L.311-7 du CRPA
+"SSE" -> "VPSC" [label =non]
+"(20) Ai-je l'accord de l'intéressé pour \ncommuniquer ces données ?" -> "(21) Occulter les mentions" [label = non]
+"VPSC" -> "(20) Ai-je l'accord de l'intéressé pour \ncommuniquer ces données ?" [label=oui]
+}
+
+subgraph cluster_2 {
+label = "Exception 3 : Données à caractère personnel"
+"DCP" [label= "(22) Ces documents font-ils mention \nde données à caractère personnel ?"]
+// Article 6 de la LPRN transposé à l'article L.312-1-1 du CRPA
+
+"VPSC" -> "DCP" [label=non]
+"(20) Ai-je l'accord de l'intéressé pour \ncommuniquer ces données ?" -> "DCP" [label=oui]
+"(21) Occulter les mentions" -> "DCP"
+// L.311-7 du CRPA
+"DCP" -> "(23) Ces données font-elles partie des \njeux listés par décret ?" [label=oui]
+"(23) Ces données font-elles partie des \njeux listés par décret ?" -> "(24) Ai-je l'autorisation de l'intéressé pour \ncommuniquer ces données ?" [label=non]
+"(24) Ai-je l'autorisation de l'intéressé pour \ncommuniquer ces données ?" -> "(25) J'anonymise ces données" [label=non]
+}
+}
+"dpi" [label= "(26) J'ai des droits de propriété intellectuelle sur ces données"]
+"DCP" -> "Pub1" [label=non]
+"(25) J'anonymise ces données" -> "Pub1"
+"(23) Ces données font-elles partie des \njeux listés par décret ?" -> "Pub1" [label=oui]
+"(24) Ai-je l'autorisation de l'intéressé pour \ncommuniquer ces données ?" -> "Pub1" [label=oui]
+"Pub1"-> "dpi"
+"Pub1" [label="Je publie ces données en \nOpen Data sur Internet et les \ncommunique au demandeur, \nle cas échéant"]  [shape=doubleoctagon,style=filled,color="lightblue"] 
+   
+subgraph cluster_6 {
+label = "Publication des données en Open Data"
+rank = same; "coutMSP"; "crea"; 
+"crea" [label= "(28) De quel type de création s'agit-il ?"]
+"coutMSP" [label="(30) Les coûts liés à l'accomplissement de \nma MSP sont-ils couverts à moins de 75% par \ndes recettes fiscales, dotations ou subventions ?"];
+// Article L324-1 du CRPA et R.324-4-1
+
+"dpi" -> "LicenceGrat1" [label=oui]
+"LicenceGrat1" [label="(31) Le principe d'une licence gratuite me convient"]
+"LicenceGrat1" -> "coutMSP" [label=non]
+"LicenceGrat1" ->  "crea" [label=oui]
+"dpi" -> "(27) Je veux \nutiliser une licence" [label=non]
+"(27) Je veux \nutiliser une licence" -> "(29) Les données \nsont dans le \ndomaine public" [label=non] 
+"(27) Je veux \nutiliser une licence" -> "LicenceGrat1" [label=oui]
+"(29) Les données \nsont dans le \ndomaine public"  [shape=Msquare,style=borders,color="mediumseagreen"fontsize=16,height=1.75,width=1.75];
+
+subgraph cluster_9 {
+label = "Accès payant aux données"
+node [style=filled,color=white];
+style=filled;
+color=lightgrey;
+
+"coutMSP" -> "(ADHOC) Je prévois un contrat ad hoc" [label=oui];
+// Articles L.324-3 et suivants du CRPA
+}
+
+subgraph cluster_4 {
+"crea" [rank=2] ;
+label = "J'offre un accès \lgratuit aux données"
+"coutMSP" -> "crea" [label=non]
+"crea" -> "BDD"
+"crea" -> "Log"
+"crea" -> "Cont"
+
+"Hom" [label="Licence non listée par décret\nsous réserve d'homologation"];
+"Log" [label="Des logiciels"];
+"BDD" [label="Des bases de données"];
+"Cont" [label="Des contenus"];
+
+"BDD" -> "Licence \nOuverte" [label="Licence \lpermissive"] 	
+"BDD" -> "ODbL" [label="Licence avec \lréciprocité"]
+"Log" -> "Apache, \nMIT, etc." [label="Licence \lpermissive"]
+"Log" -> "GNU GPL, \nCeCILL-A, etc." [label="Licence avec \lréciprocité"]
+"Log" -> "Hom" [label=option] [style=dotted]
+"BDD" -> "Hom" [label=option] [style=dotted]
+"Cont" -> "Hom" [label=option] [style=dotted]
+"Cont" -> "Licence \nOuverte" [label="Licence \lpermissive"]
+
+"Licence \nOuverte" [shape=Msquare,style=filled,color="mediumseagreen",fontsize=16,height=1.75,width=1.75];
+"ODbL"[shape=Msquare,style=filled,color="mediumseagreen",fontsize=16,height=1.75,width=1.75];
+"GNU GPL, \nCeCILL-A, etc."[shape=Msquare,style=filled,color="mediumseagreen",fontsize=16,height=1.75,width=1.75];
+"Apache, \nMIT, etc."[shape=Msquare,style=filled,color="mediumseagreen",fontsize=16,height=1.75,width=1.75];
+}
+}
+}
+
+
