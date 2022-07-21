@@ -2,7 +2,7 @@
 
 Logigramme Open Data
 
-Vous pouvez avoir [un aperçu du site](https://inno3.frama.io/logigramme-opendata/).
+Vous pouvez avoir [un aperçu du site](https://inno3.frama.io/logigramme-open-data/).
 
 # Crédits
 
