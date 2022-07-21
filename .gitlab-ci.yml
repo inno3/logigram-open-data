@@ -2,13 +2,6 @@
 # Full project: https://gitlab.com/pages/plain-html
 image: python:alpine
 
-before_script:
-  - apk add gcc
-  - apk add linux-headers
-  - apk add musl-dev
-  - pip install mkdocs
-  - pip install mkdocs-bootswatch
-
 pages:
   stage: deploy
   script:
